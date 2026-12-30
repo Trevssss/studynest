@@ -1,0 +1,9 @@
+# Files Vercel does not need for the static app + /api/questions function.
+# server/ is kept: the API function imports server/providers.js.
+data/
+tools/
+docs/
+server.js
+.env
+.env.local
+content/README.md

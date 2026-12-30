@@ -1,0 +1,19 @@
+# Local data and private state (never commit)
+data/
+.env
+.env.local
+.env.*.local
+
+# Platform folders
+.vercel/
+node_modules/
+.tools/
+
+# Editor / OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and one-off output
+*.log

@@ -1,0 +1,21 @@
+{
+  "name": "StudyNest",
+  "short_name": "StudyNest",
+  "description": "Notes, practice questions, CBT mocks and a study timer for Nigerian exam candidates.",
+  "start_url": "./index.html#/dashboard",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F7F4EC",
+  "theme_color": "#22302A",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Reading room", "url": "./index.html#/read" },
+    { "name": "Tests", "url": "./index.html#/tests" },
+    { "name": "Study timer", "url": "./index.html#/timer" }
+  ]
+}

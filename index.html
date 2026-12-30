@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f7f4ec">
+  <title>StudyNest</title>
+  <meta name="description" content="Notes, practice questions, CBT mocks and a study timer for Nigerian students preparing for JAMB UTME, WAEC and NECO.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="StudyNest">
+  <meta property="og:title" content="StudyNest — study with a plan">
+  <meta property="og:description" content="Career-based subject picks, a reading room, CBT-style mocks and a focus timer for JAMB, WAEC and NECO.">
+  <meta property="og:image" content="assets/og-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="StudyNest — study with a plan">
+  <meta name="twitter:description" content="A calm study space for Nigerian exam candidates.">
+  <meta name="twitter:image" content="assets/og-card.png">
+  <link rel="icon" href="favicon.ico" sizes="192x192">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/views.css">
+  <link rel="stylesheet" href="css/reading.css">
+  <link rel="stylesheet" href="css/tests.css">
+  <link rel="stylesheet" href="css/timer.css">
+  <link rel="stylesheet" href="css/landing.css">
+  <link rel="stylesheet" href="css/motion.css">
+  <link rel="stylesheet" href="css/print.css" media="print">
+</head>
+<body>
+  <a class="sr-only" href="#content">Skip to main content</a>
+
+  <div class="app-shell">
+    <aside class="rail" id="rail" aria-label="Primary navigation"></aside>
+
+    <div class="main">
+      <header class="topbar">
+        <div class="topbar__crumbs" id="crumbs"></div>
+        <span class="chip chip--sample" id="net-status" hidden>Offline · saved content still works</span>
+        <div class="searchbox" id="search"></div>
+        <button class="btn btn--icon btn--sm" data-sound-open aria-label="Ambient sound">♪</button>
+        <button class="btn btn--secondary btn--sm" data-theme-toggle></button>
+      </header>
+
+      <main class="content" id="content" tabindex="-1"></main>
+    </div>
+
+    <nav class="tabbar" id="tabbar" aria-label="Mobile navigation"></nav>
+  </div>
+
+  <div class="sound-pop" id="sound-pop" hidden></div>
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/data.js"></script>
+  <script src="content/careers.js"></script>
+  <script src="content/lessons.js"></script>
+  <script src="content/questions.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/content.js"></script>
+  <script src="js/icons.js"></script>
+  <script src="js/anim.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/views-core.js"></script>
+  <script src="js/views-landing.js"></script>
+  <script src="js/views-reader.js"></script>
+  <script src="js/views-tests.js"></script>
+  <script src="js/views-timer.js"></script>
+  <script src="js/views-learn.js"></script>
+  <script src="js/views-bank.js"></script>
+  <script src="js/report.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Replace the domain with your real deployment URL.
+Sitemap: https://studynest.example/sitemap.xml
