@@ -1,0 +1,14 @@
+/* Print / "Download PDF" view for notes */
+@media print {
+  body::before, .rail, .topbar, .tabbar, .toasts, .highlight-bar, .btn, .bookmark-btn, .notice, .chip { display: none !important; }
+  .main { margin: 0; }
+  .content, .note-article { max-width: none; padding: 0; }
+  body { background: #fff; color: #000; font-size: 11pt; }
+  .card { border: 0; box-shadow: none; }
+  .note-article h2 { margin-top: 18pt; }
+  .figure, .formula, .callout, .worked { break-inside: avoid; }
+  .print-head { display: block !important; margin-bottom: 18pt; border-bottom: 1px solid #000; padding-bottom: 8pt; }
+  .print-head small { text-transform: uppercase; letter-spacing: .1em; }
+  @page { margin: 18mm; }
+}
+.print-head { display: none; }

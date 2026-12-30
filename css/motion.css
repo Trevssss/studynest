@@ -1,0 +1,89 @@
+/* Motion system — purposeful, calm, interruptible */
+
+.reveal { opacity: 0; transform: translateY(14px); transition: opacity 520ms var(--ease-enter), transform 520ms var(--ease-enter); transition-delay: var(--d, 0ms); }
+.reveal.is-in { opacity: 1; transform: none; }
+
+.page-enter { animation: pageIn var(--t-page) var(--ease-enter) both; }
+@keyframes pageIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes stepIn {
+  from { opacity: 0; transform: translateX(14px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes toastIn {
+  from { opacity: 0; transform: translateY(18px) scale(.96); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes toastOut {
+  to { opacity: 0; transform: translateY(8px) scale(.97); }
+}
+@keyframes drawUnderline {
+  from { transform: scaleX(0) rotate(-1.2deg); opacity: 0; }
+  to { transform: scaleX(1) rotate(-1.2deg); opacity: .55; }
+}
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-8px) rotate(1deg); }
+}
+@keyframes floatSlower {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+@keyframes sway {
+  0%, 100% { transform: rotate(-2deg); }
+  50% { transform: rotate(3deg); }
+}
+@keyframes flicker {
+  0%, 100% { transform: scaleY(1) rotate(-1deg); }
+  35% { transform: scaleY(1.06) rotate(2deg); }
+  70% { transform: scaleY(.96) rotate(-2deg); }
+}
+@keyframes drawStroke {
+  from { stroke-dashoffset: var(--len, 400); }
+  to { stroke-dashoffset: 0; }
+}
+@keyframes pulseSoft {
+  0%, 100% { opacity: .35; transform: scale(1); }
+  50% { opacity: .1; transform: scale(1.18); }
+}
+@keyframes dashMove { to { stroke-dashoffset: -40; } }
+@keyframes tickPop {
+  0% { transform: scale(.7); opacity: 0; }
+  60% { transform: scale(1.12); opacity: 1; }
+  100% { transform: scale(1); }
+}
+
+/* Illustration controls */
+.ill-base { stroke: var(--ink); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; fill: none; }
+.ill-fill-paper { fill: var(--surface); }
+.ill-fill-vermilion { fill: var(--vermilion); stroke: var(--vermilion-deep); }
+.ill-fill-teal { fill: var(--teal); stroke: var(--teal-deep); }
+.ill-fill-gold { fill: var(--gold); stroke: var(--gold-deep); }
+.ill-draw { stroke-dasharray: var(--len, 400); stroke-dashoffset: var(--len, 400); animation: drawStroke 1.3s var(--ease-enter) forwards; }
+.ill-float { animation: floatSlow 7s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+.ill-float-slow { animation: floatSlower 10s ease-in-out infinite; transform-box: fill-box; }
+.ill-sway { animation: sway 6s ease-in-out infinite; transform-origin: bottom center; transform-box: fill-box; }
+.ill-flicker { animation: flicker 1.8s ease-in-out infinite; transform-origin: bottom center; transform-box: fill-box; }
+.ill-pulse { animation: pulseSoft 4s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+.ill-dash { stroke-dasharray: 6 6; animation: dashMove 3s linear infinite; }
+.ill-delay-1 { animation-delay: 160ms; }
+.ill-delay-2 { animation-delay: 320ms; }
+.ill-delay-3 { animation-delay: 480ms; }
+.ill-pop { animation: tickPop 420ms var(--ease-spring) both; }
+
+/* Page transition direction */
+.route-out { opacity: 0; transform: translateY(-8px); transition: opacity 160ms var(--ease-out), transform 160ms var(--ease-out); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+    scroll-behavior: auto !important;
+  }
+  .reveal { opacity: 1; transform: none; }
+  .ill-draw { stroke-dashoffset: 0; }
+}
